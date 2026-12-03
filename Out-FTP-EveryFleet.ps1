@@ -12,6 +12,10 @@ param(
     [string]$OEM
 )
 
+# Begin Script ################################################################
+
 $FTPScript = "C:\FileWatch\Script\EveryFleet_SFTP\$OEM\OUT-$OEM.txt"
 $SFTPLog = "C:\FileWatch\Script\EveryFleet_SFTP\$OEM\SFTP.log"
 & "C:\FileWatch\Script\WinSCP.COM" /script="$FTPScript" /log="$SFTPLog" /loglevel=1
+
+# End Script ##################################################################
